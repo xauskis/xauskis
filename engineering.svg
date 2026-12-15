@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="302" viewBox="0 0 1080 302">
+<defs>
+<radialGradient id="bg" cx=".81" cy=".42" r=".63"><stop stop-color="#1c4287"/><stop offset=".58" stop-color="#0c1e40"/><stop offset="1" stop-color="#080f20"/></radialGradient>
+<linearGradient id="plate" x2=".8" y2="1"><stop stop-color="#93f7ee"/><stop offset=".46" stop-color="#428bfe"/><stop offset="1" stop-color="#3438ac"/></linearGradient>
+<pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 0L88 44M0 44L88 0" stroke="#86caff" stroke-opacity=".14" fill="none"/></pattern></defs>
+<rect width="1080" height="302" rx="22" fill="url(#bg)"/>
+<path d="M490 0H1058Q1080 0 1080 22V280Q1080 302 1058 302H490Z" fill="url(#grid)"/>
+<g fill="none" stroke="#63efe1" stroke-width="1.7"><path d="M526 217l61 -30h62l113 -56M915 190l66 33h40l60 30M902 99l131 -66h47"/><circle cx="526" cy="217" r="4"/><circle cx="981" cy="223" r="4"/></g>
+<g transform="translate(833 196)" stroke-linejoin="round">
+<path d="M-138 0v19L0 88l138 -69V0" fill="#142968" stroke="#5489fb"/>
+<path d="M0 69v19l138 -69V0" fill="#0a193a" stroke="#4473cb"/>
+<path d="M-138 0L0 -69L138 0L0 69Z" fill="#2343aa" stroke="#94edff" stroke-width="1.6"/>
+<path d="M-128 15L-14 72M18 70l22 -11" stroke="#7affee" stroke-width="3"/>
+<circle cx="102" cy="29" r="2.5" fill="#88ffe5"/><circle cx="112" cy="24" r="2.5" fill="#88ffe5"/><circle cx="122" cy="19" r="2.5" fill="#88ffe5"/></g><g transform="translate(833 146)" stroke-linejoin="round">
+<path d="M-138 0v19L0 88l138 -69V0" fill="#142968" stroke="#5489fb"/>
+<path d="M0 69v19l138 -69V0" fill="#0a193a" stroke="#4473cb"/>
+<path d="M-138 0L0 -69L138 0L0 69Z" fill="#2343aa" stroke="#94edff" stroke-width="1.6"/>
+<path d="M-128 15L-14 72M18 70l22 -11" stroke="#7affee" stroke-width="3"/>
+<circle cx="102" cy="29" r="2.5" fill="#88ffe5"/><circle cx="112" cy="24" r="2.5" fill="#88ffe5"/><circle cx="122" cy="19" r="2.5" fill="#88ffe5"/></g><g transform="translate(833 96)" stroke-linejoin="round">
+<path d="M-138 0v19L0 88l138 -69V0" fill="#142968" stroke="#5489fb"/>
+<path d="M0 69v19l138 -69V0" fill="#0a193a" stroke="#4473cb"/>
+<path d="M-138 0L0 -69L138 0L0 69Z" fill="url(#plate)" stroke="#94edff" stroke-width="1.6"/>
+<path d="M-128 15L-14 72M18 70l22 -11" stroke="#7affee" stroke-width="3"/>
+<circle cx="102" cy="29" r="2.5" fill="#88ffe5"/><circle cx="112" cy="24" r="2.5" fill="#88ffe5"/><circle cx="122" cy="19" r="2.5" fill="#88ffe5"/></g>
+<g transform="translate(833 96) matrix(1 .5 -1 .5 0 0)" fill="none" stroke="white"><rect x="-45" y="-45" width="90" height="90" rx="10" stroke-width="2"/><path d="M-23 -14l15 14 -15 14M2 14H24" stroke-width="6"/></g>
+<g font-family="DejaVu Sans, sans-serif"><text x="54" y="73" font-size="17" letter-spacing="4" fill="#79efda" font-weight="bold">ENGINEERING</text>
+<text x="50" y="158" font-size="78" font-weight="bold" fill="#f6faff">xauskis</text>
+<text x="54" y="209" fill="#c5d7f3" font-size="24">Серверы · Автоматизация · AI</text>
+<path d="M55 252h49" stroke-width="4" stroke="#70e8da"/></g></svg>
